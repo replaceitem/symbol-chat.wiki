@@ -31,6 +31,8 @@ Creating a custom symbol tab requires creating a file in `assets/[namespace]/sym
 
 Where `split` can be `"codepoint"` (default) or `"line"`.
 
+Using the predefined symbol list identifiers `symbol_chat:favorites` and `symbol-chat:custom_kaomojis` will always contain the favorited symbols and custom added kaomojis from the config.
+
 # Custom symbol fonts
 
 Fonts are defined in `assets/[namespace]/symbol_fonts` with the following format:
