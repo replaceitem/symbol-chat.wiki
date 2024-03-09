@@ -1,4 +1,5 @@
 Since symbolchat 1.2.0 the symbol tabs and the symbol fonts can be modified using resourcepacks.
+This page contains information on how that works. You can also look at the [data of the built in tabs and fonts](https://github.com/replaceitem/symbol-chat/tree/master/src/main/resources/assets/symbol-chat) for reference.
 
 # Custom symbol tabs
 
