@@ -16,7 +16,7 @@ Creating a custom symbol tab requires creating a file in `assets/[namespace]/sym
 ```
 
 ### Possible values
-* `icon` Icon of the tab
+* `icon` Icon of the tab. If this is a single codepoint/symbol it is directly used as the icon. Otherwise it's treated as an identifier pointing to a gui sprite texture
 * `order` Symbol tabs are sorted in ascending order
 * `type` (Defaults to `"symbols"`) When set to `"kaomojis"`, makes the buttons in the tab occupy the whole width
 * `search_bar` (Defaults to `false`) When true, the tab has a search bar
